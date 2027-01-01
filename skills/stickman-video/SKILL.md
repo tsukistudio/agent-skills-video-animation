@@ -229,7 +229,7 @@ Pola kerja stick-figure/zach yang layak ditiru di sini:
 - SFX di bawah voice (gain ±0.38), musik underscore pelan di-ducking, bukan loop keras di awal.
 - Timing kata dari voice asli (word alignment), bukan tebakan; kalau voice ganti tapi kata sama, warp shot ke take baru.
 
-Catatan lokal: voice tetap voice utama user (jangan Kokoro/ElevenLabs bawaan repo itu), durasi Shorts channel edukasi 60–90 detik (bukan 30–45), render berat di Colab. Untuk API GSAP lihat skill `gsap`; prinsip timing/easing lihat `motion-design`.
+Catatan lokal: voice tetap voice Kunti (jangan Kokoro/ElevenLabs bawaan repo itu), durasi Shorts Tsuki Studio 60–90 detik (bukan 30–45), render berat di Colab. Untuk API GSAP lihat skill `gsap`; prinsip timing/easing lihat `motion-design`.
 
 ## Gabungan skill redundan (2026-12-31)
 Skill berikut digabung ke sini karena fungsi/pemicunya sama; isi penuhnya dipindah utuh ke file referensi di bawah, baca file itu saat topiknya muncul. Jangan cari folder lamanya lagi.

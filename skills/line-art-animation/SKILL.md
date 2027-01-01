@@ -62,7 +62,7 @@ Chrome/Chromium, encode video dan analisis klip butuh FFmpeg.
 - Kerabat gaya: `comic-book-style`, `cartoon-style`, `stop-motion-craft-style`;
   untuk explainer bergaya channel viral lihat `code-3d-explainer` (termasuk bagian pola repo explainer-video/doorlessai di dalamnya), untuk
   film pendek naratif lihat `cinecode`.
-- Cocok untuk visual channel edukasi bertema alam/desa/siklus hari dan
-  konten brand produk bernuansa pasar/dapur tradisional, dengan adegan
+- Cocok untuk visual Tsuki Studio bertema alam/desa/siklus hari dan
+  konten KinanFresh bernuansa pasar/dapur tradisional, dengan adegan
   dan karakter dibuat sendiri.
 - Beda dari `blender-animation` (bekas `animation`, lihat references/merged-animation.md di skill itu) (animasi game-ready di Blender: walk/run/combat/NLA), `animejs` (library tween JavaScript generik untuk CSS/SVG/Canvas), dan `stickman-video` (figur stickman SVG berengsel untuk Shorts viral). Line-art unik di gaya tinta SVG di atas kertas, solver gait anti-selip, dan adegan siang-malam interaktif, jadi tetap berdiri sendiri.

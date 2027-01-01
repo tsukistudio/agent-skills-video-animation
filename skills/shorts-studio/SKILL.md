@@ -56,6 +56,6 @@ Node.js 20+.
   Untuk explainer edukasi bergaya channel viral lihat
   `code-3d-explainer` (termasuk bagian pola repo explainer-video/doorlessai di dalamnya); untuk film pendek naratif lihat `cinecode`.
 - Format hook, formula naskah, dan loop performa 7 hari berguna sebagai
-  referensi riset format Shorts, termasuk untuk channel edukasi, dengan
+  referensi riset format Shorts, termasuk untuk Tsuki Studio, dengan
   topik dan brand tetap milik sendiri.
 - Beda dari `stickman-video` (termasuk bekas free-stickman-video, stickman-studio, stickman-cinematic, stickman-video-director yang sudah digabung ke sana): itu semua figur stickman 2D. Shorts Studio unik di cerita kartun 3D (karakter 2D di dunia 3D) dan Minecraft/voxel dari kode via Remotion+three.js, jadi tetap berdiri sendiri.

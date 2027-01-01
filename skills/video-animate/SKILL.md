@@ -273,3 +273,8 @@ Before this one: `find-references`, `video-moodboard`, `video-script`, `characte
 `threejs-animatic`, `varg-previz`. Alongside: `varg-video-prompting` (prompt anatomy and QA), `kling-4-keyframe-film`
 (the stills-and-harvest route), `varg-music-video` (the full music video recipe), `varg-ai` (calls and rendering). After:
 `varg-video-editing`, `hyperframes`.
+
+
+## Bab hasil gabungan (konsolidasi 2027-01-01)
+
+- `muse-video-prompt` → `references/merged-muse-video-prompt.md`

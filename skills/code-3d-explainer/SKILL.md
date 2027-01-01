@@ -228,9 +228,9 @@ Pola pemakaiannya:
   jangan meniru logo/branding channel lain.
 - Sponsor/voice berbayar yang disebut README (mis. layanan voice eksternal)
   bersifat opsional; di lingkungan ini narasi mengikuti aturan user: suara
-  asisten, durasi video menyesuaikan naskah dan suara utuh 60-90 detik untuk
+  Kunti, durasi video menyesuaikan naskah dan suara utuh 60-90 detik untuk
   video pendek, tidak dipotong di tengah kalimat.
-- Sangat relevan untuk channel edukasi (edukasi lingkungan/energi): gaya
+- Sangat relevan untuk Tsuki Studio (edukasi lingkungan/energi): gaya
   cutaway, peta, dan perbandingan skala cocok untuk topik seperti biopori,
   panen air hujan, dan energi; tetap lewat review user sebelum upload.
 - Mesin render lokal pembanding: `hyperframes` untuk komposisi

@@ -11,7 +11,7 @@ Dirancang untuk agent coding (paling baik di Claude Code, juga Cursor;
 pengguna lain menjalankannya di Codex/Antigravity). Tidak wajib layanan
 berbayar; voice-over opsional memakai kunci Gemini sendiri, ElevenLabs,
 atau suara gratis. Di lingkungan ini voice-over tetap mengikuti aturan
-user (suara asisten, bukan ElevenLabs).
+user (suara Kunti, bukan ElevenLabs).
 
 ## Pola pemakaian
 
