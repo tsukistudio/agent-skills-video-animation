@@ -29,3 +29,5 @@ Skill berikut merujuk repo/dokumentasi pihak ketiga. Isi skill adalah ringkasan 
 | video-project-github | github.com/en/site-policy, github.com/login/device, github.com/vargHQ/skills | MIT |
 | video-script | github.com/vargHQ/skills | MIT |
 | video-skills | github.com/Leonxlnx/earshot, github.com/heygen-com/hyperframes, github.com/remotion-dev/skills, github.com/vargHQ/skills | MIT |
+| parallax-style | Rekonstruksi prinsip dari postingan publik @elmabilkisti_ di Threads; skill asli tidak dibagikan publik | - |
+| raea | github.com/shinyobjectz/raea | lihat repo asal |

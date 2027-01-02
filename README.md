@@ -2,7 +2,7 @@
 
 Animasi & explainer video dari kode: Remotion, HyperFrames, Manim, three.js, stickman.
 
-Kumpulan 28 skill untuk AI agent (Muse, Claude Code, dan agent lain yang membaca format `SKILL.md`). Setiap skill ada di folder `skills/<nama-skill>/` dengan `SKILL.md` sebagai pintu masuknya, plus file pendukung (referensi, script, template) bila ada.
+Kumpulan 30 skill untuk AI agent (Muse, Claude Code, dan agent lain yang membaca format `SKILL.md`). Setiap skill ada di folder `skills/<nama-skill>/` dengan `SKILL.md` sebagai pintu masuknya, plus file pendukung (referensi, script, template) bila ada.
 
 ## Cara pakai di agent lain
 
@@ -11,7 +11,7 @@ Kumpulan 28 skill untuk AI agent (Muse, Claude Code, dan agent lain yang membaca
 3. Agent membaca `name` + `description` di frontmatter `SKILL.md` untuk memutuskan kapan skill dipakai; isi lengkapnya dibaca saat skill terpicu.
 4. Skill yang menyebut tool/library eksternal (mis. Blender, ffmpeg, Remotion) butuh tool itu terinstall terpisah; cara install per proyek dicatat di dalam skill-nya, tidak ada script instalasi yang dijalankan otomatis dari repo ini.
 
-## Daftar skill (28)
+## Daftar skill (30)
 
 | Skill | Deskripsi |
 |---|---|
@@ -29,7 +29,9 @@ Kumpulan 28 skill untuk AI agent (Muse, Claude Code, dan agent lain yang membaca
 | [maps-and-data-motion](skills/maps-and-data-motion/SKILL.md) | >- |
 | [model-split-screen](skills/model-split-screen/SKILL.md) | >- |
 | [multi-angle-monologue](skills/multi-angle-monologue/SKILL.md) | >- |
+| [parallax-style](skills/parallax-style/SKILL.md) | Animasi 2D berlapis 8 layer full code React + Remotion, siluet monokrom, kamera tracking |
 | [pov-pedesaan-walkthrough](skills/pov-pedesaan-walkthrough/SKILL.md) | Skill untuk memproduksi video POV orang pertama yang berjalan lurus menyusuri suasana pedesaan Indonesia untuk Facebook Reels. Gunakan saat membuat konsep, prom |
+| [raea](skills/raea/SKILL.md) | Referensi Render Anything Engine (reference saja, engine tidak terpasang) |
 | [remotion](skills/remotion/SKILL.md) | Referensi Remotion (remotion-dev/remotion), video programatik dengan React. Pakai saat membuat video/motion graphics sebagai komponen React deterministik, rende |
 | [scene-recast-video](skills/scene-recast-video/SKILL.md) | >- |
 | [shorts-studio](skills/shorts-studio/SKILL.md) | Referensi Shorts Studio Skills (fahniazz/shorts-studio-skills), Shorts kartun 3D dan Minecraft dari kode. Pakai saat membuat Shorts/TikTok/Reels vertikal berupa |
